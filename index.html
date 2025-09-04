@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batman: O Cavaleiro das Trevas</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="./images/batman-icon-png-12040.png" type="image/png">
+
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/batman-icon-png-12040.png" alt="Batman Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sinopse">Sinopse</a></li>
+                <li><a href="#trailer">Trailer</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#dados">Dados</a></li>
+                <li><a href="#criticas">Críticas</a></li>
+                <li><a href="#footer">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Batman: O Cavaleiro das Trevas</h1>
+            <p>"Você ou morre como herói, ou vive o suficiente para se tornar o vilão."</p>
+            <a href="#trailer" class="btn">Assista ao Trailer</a>
+        </div>
+    </section>
+
+    <!-- Sinopse -->
+    <section id="sinopse" class="sinopse">
+        <h2>Sinopse</h2>
+        <p>
+            Com a ajuda do tenente Jim Gordon e do promotor público Harvey Dent,
+            Batman mantém a ordem em Gotham City. Mas um jovem criminoso conhecido como Coringa
+            mergulha a cidade no caos, forçando o Cavaleiro das Trevas a enfrentar o maior dilema de sua vida.
+        </p>
+    </section>
+
+    <!-- Trailer -->
+    <section id="trailer" class="trailer">
+        <h2>Trailer Oficial</h2>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/EXeTwQWrcwY?si=N11tEDodeIj9qWH6"
+                title="Trailer Batman Cavaleiro das Trevas" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- Personagens -->
+    <section id="personagens" class="personagens">
+        <h2>Personagens</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="./images/21d43c5b6eff9fac72daaa43a2081dc1.jpeg" alt="Batman">
+                <h3>Batman</h3>
+                <p>O Cavaleiro das Trevas, protetor de Gotham.</p>
+            </div>
+            <div class="card">
+                <img src="./images/15163996455a626c1ddf040_1516399645_3x2_rt.jpg" alt="Coringa">
+                <h3>Coringa</h3>
+                <p>O agente do caos que desafia Batman.</p>
+            </div>
+            <div class="card">
+                <img src="images/Aaron-Eckhart-Harvey-Dent-batman-o-cavaleiro-das-trevas.webp" alt="Harvey Dent">
+                <h3>Harvey Dent</h3>
+                <p>O promotor público de Gotham que se transforma em Duas-Caras.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dados do Filme -->
+    <section id="dados">
+        <div class="stats">
+            <div class="section">
+                <h2>Números do Filme</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>9.0</h3>
+                        <p>Nota IMDb</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>$1.0B</h3>
+                        <p>Bilheteria Mundial</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>94%</h3>
+                        <p>Rotten Tomatoes</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>152min</h3>
+                        <p>Duração</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Críticas -->
+    <section id="criticas" class="criticas">
+        <h2>Críticas e Frases Marcantes</h2>
+        <div class="criticas-grid">
+            <div class="critica">
+                <p>"Um dos melhores filmes de super-heróis de todos os tempos." – The Guardian</p>
+            </div>
+            <div class="critica">
+                <p>"Heath Ledger entrega a performance definitiva do Coringa." – Rolling Stone</p>
+            </div>
+            <div class="critica">
+                <p>"Você ou morre como herói, ou vive o suficiente para se tornar o vilão." – Harvey Dent</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2025 - Landing Page | Batman: O Cavaleiro das Trevas</p>
+        <p>Desenvolvido por João Carlos</p>
+        <a href="https://github.com/JoaoCSO" target="_blank" class="github-link">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+    </footer>
+
+    <!-- Script para menu mobile -->
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

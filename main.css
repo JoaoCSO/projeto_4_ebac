@@ -1,0 +1,326 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    background-color: #0d0d0d;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 50px;
+    height: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5c518;
+}
+
+/* Botão Hamburger (mobile) */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Hero Section com Parallax */
+.hero {
+    background: url(./images/49eeda38b5fe2ef033861ef6b07ea914eeef437cdb1dd35e282d9acce008779e.jpg) no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background-attachment: fixed;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #f5c518;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+/* Sinopse */
+.sinopse {
+    padding: 80px 20px;
+    text-align: center;
+    background: #111;
+}
+
+.sinopse h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #f5c518;
+}
+
+/* Trailer */
+.trailer {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.trailer h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #f5c518;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Personagens */
+.personagens {
+    padding: 80px 20px;
+    text-align: center;
+    background: #111;
+}
+
+.personagens h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #f5c518;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #222;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #f5c518;
+}
+
+/* Statistics Section */
+.stats {
+    background: rgba(255, 215, 0, 0.1);
+    padding: 60px 0;
+    margin: 80px 0;
+}
+
+.stats .section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    text-align: center; /* Centraliza tudo dentro da seção */
+}
+
+.stats .section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #ffd700;
+    text-align: center;
+    position: relative;
+}
+
+/* Linha decorativa */
+.stats .section h2::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background: #ffd700;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.stat-item h3 {
+    font-size: 3rem;
+    color: #ffd700;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.stat-item p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Críticas */
+.criticas {
+    padding: 80px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.criticas h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #f5c518;
+}
+
+.criticas-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.critica {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+footer .github-link {
+    color: #f5c518;
+    text-decoration: none;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+footer .github-link:hover {
+    color: #fff;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        width: 200px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .stat-item h3 {
+        font-size: 2rem;
+    }
+}
